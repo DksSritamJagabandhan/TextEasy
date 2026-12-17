@@ -25,14 +25,14 @@ class CommunicationRequest(BaseModel):
     recipient: Optional[str] = Field(default="", max_length=200)
     purpose: Optional[str] = Field(default="", max_length=300)
     details: Optional[str] = Field(default="", max_length=8000)
-    tone: str = Field(default="Professional", max_length=50)
+    tone: str = Field(default="", max_length=50)
     length: str = Field(default="Medium", max_length=30)
-    channel: Optional[str] = Field(default="Official message", max_length=100)
+    channel: Optional[str] = Field(default="", max_length=100)
     completed: Optional[str] = Field(default="", max_length=4000)
     ongoing: Optional[str] = Field(default="", max_length=4000)
     pending: Optional[str] = Field(default="", max_length=4000)
     blockers: Optional[str] = Field(default="", max_length=4000)
-    format: Optional[str] = Field(default="Bullet points", max_length=100)
+    format: Optional[str] = Field(default="", max_length=100)
     instruction: Optional[str] = Field(default="", max_length=5000)
 
 

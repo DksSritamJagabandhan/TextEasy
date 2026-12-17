@@ -14,7 +14,7 @@ const tools = [
   { id: "suggest", number: "08", icon: "💡", title: "What Should I Say?", description: "Explain your situation and get message ideas you can use.", tag: "New", color: "violet" },
 ];
 
-const languages = ["Hindi", "Odia", "English", "Tamil", "Telugu", "Bengali", "Marathi", "Gujarati", "Kannada", "Malayalam", "Punjabi", "French", "German", "Spanish", "Japanese", "Chinese", "Arabic"];
+const languages = ["Hindi","Hinglish", "Odia", "English", "Tamil", "Telugu", "Bengali", "Marathi", "Gujarati", "Kannada", "Malayalam", "Punjabi", "French", "German", "Spanish", "Japanese", "Chinese", "Arabic"];
 
 function App() {
   const [activeTool, setActiveTool] = useState("home");
@@ -31,8 +31,8 @@ function App() {
   const [communicationLoading, setCommunicationLoading] = useState(false);
   const [communicationResult, setCommunicationResult] = useState(null);
   const [formValues, setFormValues] = useState({
-    situation: "", recipient: "Manager", purpose: "Leave request", details: "", tone: "Professional", length: "Medium",
-    channel: "Official message", completed: "", ongoing: "", pending: "", blockers: "", format: "Bullet points", instruction: ""
+    situation: "", recipient: "", purpose: "", details: "", tone: "", length: "Medium",
+    channel: "", completed: "", ongoing: "", pending: "", blockers: "", format: "", instruction: ""
   });
 
   const textareaRef = useRef(null);

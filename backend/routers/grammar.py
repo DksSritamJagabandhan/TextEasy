@@ -65,7 +65,7 @@ Rules:
 - Do not create duplicate issues.
 - The "original" value must exactly match the incorrect text.
 - The "suggestion" value must contain the corrected text.
-- Keep messages short.
+- Keep messages in details as you are a grammer teacher and explain to your student for learning purpose.
 - If there are no errors, return an empty issues array.
 Each issue type must be one of:
 - spelling

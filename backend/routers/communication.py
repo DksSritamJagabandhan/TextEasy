@@ -113,7 +113,7 @@ Return JSON:
             f"Who the user is speaking to: {_clean(request.recipient)}"
         )
         instruction = f"""
-The user knows what they want to communicate but needs help finding the right words.
+The user knows what they want to communicate but needs help finding the right words to express to someone.
 Create three distinct ready-to-send options: a {tone.lower()} option, a friendly/natural option,
 and a short option. Keep the meaning faithful to the situation.
 Length preference: {length}. Do not invent facts or commitments.

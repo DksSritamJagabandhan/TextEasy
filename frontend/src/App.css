@@ -23,7 +23,7 @@
 body {
     margin: 0;
     min-width: 320px;
-    background: #f5f7fb
+    background: rgb(152 202 246)
 }
 
 button,
@@ -69,7 +69,7 @@ button {
     width: 39px;
     height: 39px;
     border-radius: 12px;
-    background: #2563eb;
+    background: #0039a5;
     color: #fff;
     display: grid;
     place-items: center;
@@ -85,7 +85,7 @@ button {
 
 .brand em {
     font-style: normal;
-    color: #2563eb
+    color: #0039a5
 }
 
 .brand small {
@@ -131,7 +131,7 @@ button {
     font-size: 10px;
     font-weight: 800;
     letter-spacing: 1.35px;
-    color: #758198
+    color: #0039a5
 }
 
 .welcome-section h1 {
@@ -142,12 +142,12 @@ button {
 }
 
 .welcome-section h1 span {
-    color: #2563eb
+    color: #0039a5
 }
 
 .welcome-section p {
     max-width: 550px;
-    color: #687386;
+    color: #172033;
     font-size: 14px;
     line-height: 1.75;
     margin: 0
@@ -165,11 +165,11 @@ button {
     position: absolute;
     width: 180px;
     height: 180px;
-    border: 1px dashed #b9cdfd;
+    border: 1px dashed #0039a5;
     border-radius: 50%;
     left: 45px;
     top: 10px;
-    background: radial-gradient(circle at center, #eaf1ff 0, #f3f6ff 60%, transparent 61%)
+    background: radial-gradient(circle at center, rgb(152 202 246) 0, #0039a5 60%, #ffffff00 61%);
 }
 
 .art-bubble {
@@ -244,7 +244,7 @@ button {
 .quick-writer-heading p,
 .section-heading p {
     font-size: 12px;
-    color: var(--muted);
+    color: #172033;
     margin: 0
 }
 
@@ -409,7 +409,8 @@ button {
 .large-tool-icon {
     width: 43px;
     height: 43px;
-    border-radius: 13px;
+    border: 1px solid;
+    border-radius: 15px;
     display: grid;
     place-items: center;
     font-size: 21px
@@ -589,7 +590,7 @@ button {
 
 .tool-page-heading p {
     font-size: 12px;
-    color: #748094;
+    color: #172033;
     margin: 0
 }
 
